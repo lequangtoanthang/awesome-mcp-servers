@@ -79,7 +79,7 @@ A curated list of awesome Model Context Protocol (MCP) servers. MCP is an open p
 - 🛒 - [E-Commerce](#e-commerce)
 - 📦 - [Data Platforms](#data-platforms)
 - 🤖 - [Robotics & Physical AI](#robotics)
-
+- [vn-propfin-mcp](https://github.com/lequangtoanthang/vn-propfin-llm-benchmark) - Deterministic real-estate cashflow (ACT/365), NPV payment schedule comparison, post-grace mortgage amortization stress-testing, statutory Vietnam tax/deposit verification, and community bank rate registry.
 <sup><details>
 
 <summary>Legend</summary>
